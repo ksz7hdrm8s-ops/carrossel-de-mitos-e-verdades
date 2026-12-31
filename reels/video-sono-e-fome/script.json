@@ -1,10 +1,92 @@
-{"voice":"pt-BR-FranciscaNeural","rate":"+0%","leadSec":0.2,"tailSec":0.45,"lines":[
-{"shot":1,"text":"Dormiu mal"},{"shot":1,"text":"e passou o dia querendo doce?"},
-{"shot":2,"text":"Pode não ser falta"},{"shot":2,"text":"de força de vontade."},
-{"shot":3,"text":"Dormir pouco"},{"shot":3,"text":"pode aumentar a fome"},
-{"shot":4,"text":"e a vontade de comer"},{"shot":4,"text":"alimentos mais calóricos."},
-{"shot":5,"text":"E também pesa no humor:"},
-{"shot":6,"text":"a pessoa fica mais irritada,"},{"shot":6,"text":"mais ansiosa"},
-{"shot":7,"text":"e com menos energia"},{"shot":7,"text":"para treinar."},
-{"shot":8,"text":"Faça um teste por sete dias:"},{"shot":8,"text":"anote a hora em que dormiu,"},{"shot":8,"text":"como acordou,"},{"shot":8,"text":"seu humor e sua fome."},{"shot":8,"text":"Veja se existe um padrão."},
-{"shot":9,"text":"Salve para começar hoje."},{"shot":9,"text":"E, se o sono ruim continuar,"},{"shot":9,"text":"procure um médico."}]}
+{
+ "voice": "pt-BR-AntonioNeural",
+ "rate": "+0%",
+ "leadSec": 0.2,
+ "tailSec": 1.3,
+ "lines": [
+  {
+   "shot": 1,
+   "text": "Dormiu mal"
+  },
+  {
+   "shot": 1,
+   "text": "e passou o dia querendo doce?"
+  },
+  {
+   "shot": 2,
+   "text": "Pode não ser falta"
+  },
+  {
+   "shot": 2,
+   "text": "de força de vontade."
+  },
+  {
+   "shot": 3,
+   "text": "Dormir pouco"
+  },
+  {
+   "shot": 3,
+   "text": "pode aumentar a fome"
+  },
+  {
+   "shot": 4,
+   "text": "e a vontade de comer"
+  },
+  {
+   "shot": 4,
+   "text": "alimentos mais calóricos."
+  },
+  {
+   "shot": 5,
+   "text": "E também pesa no humor:"
+  },
+  {
+   "shot": 6,
+   "text": "a pessoa fica mais irritada,"
+  },
+  {
+   "shot": 6,
+   "text": "mais ansiosa"
+  },
+  {
+   "shot": 7,
+   "text": "e com menos energia"
+  },
+  {
+   "shot": 7,
+   "text": "para treinar."
+  },
+  {
+   "shot": 8,
+   "text": "Faça um teste por sete dias:"
+  },
+  {
+   "shot": 9,
+   "text": "anote a hora em que dormiu,"
+  },
+  {
+   "shot": 9,
+   "text": "como acordou,"
+  },
+  {
+   "shot": 9,
+   "text": "seu humor e sua fome."
+  },
+  {
+   "shot": 10,
+   "text": "Veja se existe um padrão."
+  },
+  {
+   "shot": 11,
+   "text": "Salve para começar hoje."
+  },
+  {
+   "shot": 12,
+   "text": "E, se o sono ruim continuar,"
+  },
+  {
+   "shot": 12,
+   "text": "procure um médico."
+  }
+ ]
+}

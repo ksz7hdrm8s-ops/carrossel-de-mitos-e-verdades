@@ -100,5 +100,34 @@ art('tampa',180,580,a=>a.p('M0 0 H180 V580 H0Z',{w:0,f:'#FDFDFC'}));
 art('bateria',520,240,a=>{a.p('M16 30 H456 V210 H16Z',{w:9,});a.p('M456 86 H494 V154 H456',{w:9,f:'#fff'})});
 art('carga1',420,160,a=>a.p('M0 0 H420 V160 H0Z',{w:0,f:'#8cc79a'}));
 art('carga2',420,160,a=>a.p('M0 0 H420 V160 H0Z',{w:0,f:RED}));
+
+F.feliz=a=>{for(const X of[-26,18]){a.e(X,-8,7,14,{f:INK,w:0});a.p(`M${X-16} -38 Q${X} -50 ${X+16} -38`,{w:5.5})}a.p('M-38 20 Q-4 28 32 18 Q24 52 -4 52 Q-32 50 -38 20Z',{w:5.5,f:'#fff'});a.p('M-20 45 Q-4 32 14 44 Q-4 56 -20 45Z',{w:0,f:RED})};
+F.ouve=a=>{for(const X of[-26,18]){a.e(X,-6,7,13,{f:INK,w:0});a.p(`M${X-15} -34 Q${X} -44 ${X+15} -36`,{w:5.5})}a.p('M-24 34 Q-4 48 20 32',{w:6})};
+art('calendario',960,470,a=>{const p=a.p;p('M20 60 H940 V450 H20Z',{f:'#fff',w:8});p('M20 60 H940 V160 H20Z',{f:RED,w:8});for(const X of[180,780])p(`M${X} 24 V96`,{w:14});
+ ['1','2','3','4','5','6','7'].forEach((n,i)=>{const X=50+i*126;p(`M${X} 200 h104 v210 h-104Z`,{w:4.5,s:'#8b9096'});a.t(n,X+52,246,58,'#6b7075')})});
+art('visto',100,90,a=>a.p('M14 48 L38 74 L86 14',{w:14,s:'#3f9f62'}));
+art('aponta',620,800,a=>{const p=a.p;p('M300 268 C306 350 302 430 300 500');p('M300 500 C272 580 256 660 242 752');p('M300 500 C338 580 352 660 366 752');a.foot(222,762);a.foot(388,762);
+ p('M302 300 C360 330 420 320 446 270 L470 150');p('M470 140 L478 96',{w:9});a.hand(470,146);p('M302 300 C250 350 200 380 196 430 C210 456 250 446 288 430');a.hand(290,430);a.head(300,190,-.06,F.feliz);p('M510 90 l24 -16 M514 122 l30 0 M440 76 l-10 -26',{w:5})});
+art('caderno',900,1080,a=>{const p=a.p;p('M70 20 H880 V1060 H70Z',{f:'#fff',w:8});p('M70 20 H150 V1060 H70Z',{f:'#fbe3bd',w:6});for(let y=80;y<1040;y+=96){a.e(72,y,10,10,{f:'#fff',w:5});p(`M34 ${y} H72`,{w:7})}for(const y of[280,535,790])p(`M180 ${y} H850`,{w:4,s:'#b9d0e6'})});
+art('lapis',170,170,a=>{a.p('M20 150 L38 100 L128 10 L160 42 L70 132Z',{f:'#ffd45c',w:6});a.p('M38 100 L70 132',{w:5});a.p('M128 10 L160 42 L144 58 L112 26Z',{f:PINK,w:5});a.p('M20 150 L26 132 L38 144Z',{f:INK,w:4})});
+art('sol',150,150,a=>{a.e(75,75,34,34,{f:'#ffd45c',w:6});for(let i=0;i<8;i++){const t=i*Math.PI/4,c=Math.cos(t),s=Math.sin(t);a.p(`M${75+c*48} ${75+s*48} L${75+c*66} ${75+s*66}`,{w:6})}});
+art('carinha',150,150,a=>{a.e(75,75,60,60,{f:YEL,w:6});a.e(56,62,6,10,{f:INK,w:0});a.e(94,62,6,10,{f:INK,w:0});a.p('M46 92 Q75 120 104 92',{w:6})});
+art('barra',90,400,a=>a.p('M5 5 H85 V395 H5Z',{f:'#a9c8e8',w:6}));
+art('ponto',60,60,a=>a.e(30,30,22,22,{f:RED,w:5}));
+art('aro',240,620,a=>{a.p('M120 16 C20 20 14 200 16 320 C18 500 50 604 124 604 C210 600 226 460 224 300 C222 120 200 10 104 22',{w:9,s:RED})});
+const mark=f=>a=>a.p('M20 20 H280 V460 L150 350 L20 460Z',{w:10,f});art('marca0',300,480,mark('#fff'));art('marca1',300,480,mark(RED));
+art('consulta',1000,800,a=>{const p=a.p;
+ // patient on the left
+ p('M250 290 C256 370 252 440 250 500');p('M250 500 C230 580 216 660 204 752');p('M250 500 C282 580 292 660 302 752');a.foot(188,762);a.foot(324,762);
+ p('M252 318 C200 370 176 410 190 470');a.hand(192,474);p('M252 318 C310 370 350 390 404 372');
+ // notebook handed over
+ p('M392 312 L492 300 L502 404 L402 416Z',{f:YEL,w:6});p('M414 338 l60 -7 M417 362 l60 -7 M420 386 l40 -5',{w:4,s:'#777'});a.hand(404,376);
+ a.x.save();a.x.translate(250,210);a.x.scale(-1,1);a.head(0,0,-.05,F.ouve);a.x.restore();
+ // doctor on the right, open white coat
+ p('M740 500 C722 580 712 660 700 752');p('M740 500 C772 580 786 660 796 752');a.foot(682,762);a.foot(816,762);
+ p('M740 284 C690 300 676 330 672 380 L658 590 L826 590 L812 380 C808 330 790 300 740 284Z',{f:'#fff'});p('M740 300 V590');p('M704 298 L740 356 L776 298',{w:6});
+ p('M712 306 C700 400 742 420 744 374',{w:6,s:'#3f6fae'});a.e(745,394,13,13,{f:'#cfe0f1',w:5,s:'#3f6fae'});p('M776 470 h34 M793 453 v34',{w:7,s:RED});
+ p('M686 330 C640 390 580 410 508 380');a.hand(504,376);p('M798 330 C850 390 856 440 838 500');a.hand(836,506);
+ a.head(740,200,.05,F.feliz)});
 // proof sheet
 (async()=>{const {loadImage}=createRequire(S+'/package.json')('@napi-rs/canvas');const L=fs.readdirSync(__dirname+'/art').filter(f=>f.endsWith('.png'));const c=createCanvas(2000,1700),x=c.getContext('2d');x.fillStyle='#d9e4dc';x.fillRect(0,0,2000,1700);let i=0;for(const f of L){const m=await loadImage(__dirname+'/art/'+f),s=Math.min(380/m.width,320/m.height);x.drawImage(m,(i%5)*400+10,Math.floor(i/5)*340+10,m.width*s,m.height*s);i++}fs.writeFileSync(__dirname+'/proof.png',c.toBuffer('image/png'))})();
